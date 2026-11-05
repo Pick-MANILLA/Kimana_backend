@@ -3,8 +3,6 @@
 
 # local runtime
 .storage/
-.env
-.env.local
 *.log
 
 # planning / working docs (kept out of the repo by request)
@@ -13,4 +11,5 @@ docs/
 # editor / OS
 .DS_Store
 .idea/
-.vscode/
+config.bat
+node_modules
